@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion"
 import Image from "next/image"
+import Link from "next/link"
 
 export function Hero() {
   return (
@@ -60,12 +61,11 @@ export function Hero() {
           transition={{ duration: 1, delay: 1 }}
           className="flex flex-col md:flex-row items-center justify-center gap-8"
         >
-          <button className="px-12 py-4 bg-primary text-primary-foreground uppercase text-xs tracking-[0.2em] hover:bg-foreground hover:text-background transition-all duration-500 hover:px-14">
-            View Menu
-          </button>
-          <button className="px-12 py-4 border border-foreground/20 uppercase text-xs tracking-[0.2em] hover:bg-foreground hover:text-background transition-all duration-500">
-            Our Story
-          </button>
+          <Link href="#menu">
+            <button className="px-12 py-4 bg-primary text-primary-foreground uppercase text-xs tracking-[0.2em] hover:bg-foreground hover:text-background transition-all duration-500 hover:px-14">
+              View Menu
+            </button>
+          </Link>
         </motion.div>
       </div>
 
